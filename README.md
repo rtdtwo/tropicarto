@@ -58,7 +58,9 @@ npm run build
 
 - Additional basins and data sources
 - Storm selection and comparison
-- Track animation## Motivation
+- Track animation
+
+## Motivation
 
 The India Meteorological Department (IMD) maintains and publicly releases decades of valuable tropical cyclone best-track data. While its Cyclone eAtlas provides a platform for exploring this information, it requires users to register and log in.
 
@@ -88,7 +90,6 @@ Tropicarto is released under the [MIT License](https://opensource.org/license/mi
 In keeping with the philosophy behind this project, I believe that software built to make scientific data more accessible should itself be freely accessible.
 
 Third-party meteorological datasets and map imagery remain subject to their respective providers' licensing and usage terms.
-
 
 ## Disclaimer
 
