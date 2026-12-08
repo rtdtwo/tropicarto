@@ -1,4 +1,4 @@
-import { Badge, Card, Group, Select, Stack, Text } from "@mantine/core";
+import { Anchor, Badge, Card, Divider, Group, Select, Stack, Text } from "@mantine/core";
 import { YearPicker } from "@mantine/dates";
 import { BASINS, type Basin } from "../constants/basins";
 import StormList from "./StormList";
@@ -43,6 +43,17 @@ const Sidebar = (props: SidebarProps) => {
         </Stack>
 
         <StormList loading={props.loading} storms={props.storms} />
+
+        <Divider />
+
+        <Text size="xs" c="dimmed" ta="center" lh={1.5} style={{ flexShrink: 0 }}>
+            Independent and open source. Data courtesy of respective agencies. Not for operational forecasting. { } 
+            <Anchor href="https://github.com/rtdtwo/tropicarto" target="_blank" rel="noopener noreferrer" size="xs" ta="center" underline="hover">
+                View source code on GitHub
+            </Anchor>.
+        </Text>
+
+
 
     </Stack>
 }
