@@ -1,0 +1,825 @@
+[
+    {
+        "id": "IMD-1983-001",
+        "name": null,
+        "year": 1983,
+        "sourceSerial": "1",
+        "subBasin": "ARB",
+        "metadata": {
+            "maxWind": 25.0,
+            "minPressure": null
+        },
+        "track": [
+            {
+                "time": "1983-06-20T03:00:00Z",
+                "lat": 20.5,
+                "lon": 71.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": 1.5,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 2,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-20T12:00:00Z",
+                "lat": 21.0,
+                "lon": 70.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 3,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-20T18:00:00Z",
+                "lat": 21.5,
+                "lon": 70.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 4,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-21T03:00:00Z",
+                "lat": 22.0,
+                "lon": 70.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 5,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-22T03:00:00Z",
+                "lat": 22.5,
+                "lon": 71.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 6,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-22T12:00:00Z",
+                "lat": 23.0,
+                "lon": 71.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 7,
+                "isobarDiameter": null
+            }
+        ]
+    },
+    {
+        "id": "IMD-1983-002",
+        "name": null,
+        "year": 1983,
+        "sourceSerial": "2",
+        "subBasin": "BOB",
+        "metadata": {
+            "maxWind": 30.0,
+            "minPressure": null
+        },
+        "track": [
+            {
+                "time": "1983-06-24T03:00:00Z",
+                "lat": 18.0,
+                "lon": 87.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": 2.0,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 9,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-24T12:00:00Z",
+                "lat": 18.0,
+                "lon": 86.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": 2.0,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 10,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-24T18:00:00Z",
+                "lat": 18.5,
+                "lon": 86.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": 2.0,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 11,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-25T03:00:00Z",
+                "lat": 19.0,
+                "lon": 85.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": 2.0,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 12,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-25T12:00:00Z",
+                "lat": 19.5,
+                "lon": 85.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": 2.0,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 13,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-25T18:00:00Z",
+                "lat": 19.5,
+                "lon": 84.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": 2.0,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 14,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-26T03:00:00Z",
+                "lat": 20.0,
+                "lon": 83.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 16,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-26T12:00:00Z",
+                "lat": 21.0,
+                "lon": 83.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 17,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-27T03:00:00Z",
+                "lat": 22.0,
+                "lon": 81.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 18,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-06-27T12:00:00Z",
+                "lat": 23.5,
+                "lon": 78.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 19,
+                "isobarDiameter": null
+            }
+        ]
+    },
+    {
+        "id": "IMD-1983-003",
+        "name": null,
+        "year": 1983,
+        "sourceSerial": "3",
+        "subBasin": "LAND",
+        "metadata": {
+            "maxWind": 30.0,
+            "minPressure": null
+        },
+        "track": [
+            {
+                "time": "1983-08-04T00:00:00Z",
+                "lat": 23.0,
+                "lon": 87.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 22,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-04T03:00:00Z",
+                "lat": 23.5,
+                "lon": 87.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 23,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-04T06:00:00Z",
+                "lat": 24.0,
+                "lon": 88.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 24,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-04T12:00:00Z",
+                "lat": 24.0,
+                "lon": 89.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 25,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-04T18:00:00Z",
+                "lat": 23.0,
+                "lon": 89.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 26,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-05T03:00:00Z",
+                "lat": 22.5,
+                "lon": 88.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 27,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-05T12:00:00Z",
+                "lat": 23.0,
+                "lon": 87.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 28,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-06T03:00:00Z",
+                "lat": 22.5,
+                "lon": 86.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 29,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-06T12:00:00Z",
+                "lat": 22.5,
+                "lon": 84.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 30,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-07T03:00:00Z",
+                "lat": 21.0,
+                "lon": 81.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 31,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-07T12:00:00Z",
+                "lat": 21.0,
+                "lon": 80.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 32,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-08T00:00:00Z",
+                "lat": 21.5,
+                "lon": 72.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 33,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-08T03:00:00Z",
+                "lat": 21.5,
+                "lon": 72.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 34,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-08T06:00:00Z",
+                "lat": 21.5,
+                "lon": 72.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 35,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-08T12:00:00Z",
+                "lat": 22.0,
+                "lon": 70.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 36,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-08T18:00:00Z",
+                "lat": 22.0,
+                "lon": 69.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 37,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-09T03:00:00Z",
+                "lat": 22.5,
+                "lon": 66.5,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 38,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-09T12:00:00Z",
+                "lat": 22.5,
+                "lon": 62.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 39,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-09T18:00:00Z",
+                "lat": 22.0,
+                "lon": 61.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 40,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-10T03:00:00Z",
+                "lat": 21.5,
+                "lon": 60.0,
+                "wind": 30.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 4.463400119024003,
+                "outermostIsobar": null,
+                "sourceRow": 41,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-10T12:00:00Z",
+                "lat": 21.5,
+                "lon": 59.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 43,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-08-10T18:00:00Z",
+                "lat": 21.5,
+                "lon": 57.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 44,
+                "isobarDiameter": null
+            }
+        ]
+    },
+    {
+        "id": "IMD-1983-004",
+        "name": null,
+        "year": 1983,
+        "sourceSerial": "4",
+        "subBasin": "LAND",
+        "metadata": {
+            "maxWind": 25.0,
+            "minPressure": null
+        },
+        "track": [
+            {
+                "time": "1983-09-09T00:00:00Z",
+                "lat": 25.0,
+                "lon": 82.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 46,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-09T03:00:00Z",
+                "lat": 24.5,
+                "lon": 82.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 47,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-09T06:00:00Z",
+                "lat": 24.5,
+                "lon": 81.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 48,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-09T12:00:00Z",
+                "lat": 24.5,
+                "lon": 80.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 49,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-09T18:00:00Z",
+                "lat": 25.0,
+                "lon": 79.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 50,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-10T00:00:00Z",
+                "lat": 25.5,
+                "lon": 79.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 51,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-10T03:00:00Z",
+                "lat": 27.0,
+                "lon": 80.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 52,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-10T06:00:00Z",
+                "lat": 27.5,
+                "lon": 80.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 53,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-09-10T12:00:00Z",
+                "lat": 28.0,
+                "lon": 79.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": null,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 54,
+                "isobarDiameter": null
+            }
+        ]
+    },
+    {
+        "id": "IMD-1983-005",
+        "name": "HERBERT",
+        "year": 1983,
+        "sourceSerial": "5",
+        "subBasin": "BOB",
+        "metadata": {
+            "maxWind": 55.0,
+            "minPressure": null
+        },
+        "track": [
+            {
+                "time": "1983-10-14T03:00:00Z",
+                "lat": 19.0,
+                "lon": 91.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": 1.5,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 57,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-10-14T12:00:00Z",
+                "lat": 19.5,
+                "lon": 90.5,
+                "wind": 55.0,
+                "pressure": null,
+                "ci": 4.0,
+                "pressureDrop": 15.001983733386234,
+                "outermostIsobar": null,
+                "sourceRow": 58,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-10-15T03:00:00Z",
+                "lat": 21.5,
+                "lon": 91.5,
+                "wind": 55.0,
+                "pressure": null,
+                "ci": 4.0,
+                "pressureDrop": 15.001983733386234,
+                "outermostIsobar": null,
+                "sourceRow": 59,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-10-15T12:00:00Z",
+                "lat": 21.5,
+                "lon": 91.5,
+                "wind": 40.0,
+                "pressure": null,
+                "ci": 3.0,
+                "pressureDrop": 7.934933544931562,
+                "outermostIsobar": null,
+                "sourceRow": 60,
+                "isobarDiameter": null
+            }
+        ]
+    },
+    {
+        "id": "IMD-1983-006",
+        "name": null,
+        "year": 1983,
+        "sourceSerial": "6",
+        "subBasin": "BOB",
+        "metadata": {
+            "maxWind": 90.0,
+            "minPressure": null
+        },
+        "track": [
+            {
+                "time": "1983-11-06T03:00:00Z",
+                "lat": 12.0,
+                "lon": 88.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": 1.5,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 63,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-11-06T12:00:00Z",
+                "lat": 13.0,
+                "lon": 87.5,
+                "wind": 40.0,
+                "pressure": null,
+                "ci": 2.5,
+                "pressureDrop": 7.934933544931562,
+                "outermostIsobar": null,
+                "sourceRow": 64,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-11-07T03:00:00Z",
+                "lat": 15.5,
+                "lon": 88.5,
+                "wind": 45.0,
+                "pressure": null,
+                "ci": 3.0,
+                "pressureDrop": 10.042650267804008,
+                "outermostIsobar": null,
+                "sourceRow": 65,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-11-07T12:00:00Z",
+                "lat": 15.5,
+                "lon": 88.5,
+                "wind": 45.0,
+                "pressure": null,
+                "ci": 3.0,
+                "pressureDrop": 10.042650267804008,
+                "outermostIsobar": null,
+                "sourceRow": 66,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-11-08T03:00:00Z",
+                "lat": 17.0,
+                "lon": 89.0,
+                "wind": 65.0,
+                "pressure": null,
+                "ci": 4.5,
+                "pressureDrop": 20.953183892084905,
+                "outermostIsobar": null,
+                "sourceRow": 67,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-11-08T12:00:00Z",
+                "lat": 18.5,
+                "lon": 90.0,
+                "wind": 90.0,
+                "pressure": null,
+                "ci": 5.0,
+                "pressureDrop": 40.17060107121603,
+                "outermostIsobar": null,
+                "sourceRow": 68,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-11-09T03:00:00Z",
+                "lat": 19.5,
+                "lon": 91.0,
+                "wind": 90.0,
+                "pressure": null,
+                "ci": 5.0,
+                "pressureDrop": 40.17060107121603,
+                "outermostIsobar": null,
+                "sourceRow": 69,
+                "isobarDiameter": null
+            }
+        ]
+    },
+    {
+        "id": "IMD-1983-007",
+        "name": null,
+        "year": 1983,
+        "sourceSerial": "7",
+        "subBasin": "LAND",
+        "metadata": {
+            "maxWind": 25.0,
+            "minPressure": null
+        },
+        "track": [
+            {
+                "time": "1983-12-21T12:00:00Z",
+                "lat": 7.5,
+                "lon": 81.0,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": 1.5,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 71,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-12-22T03:00:00Z",
+                "lat": 8.5,
+                "lon": 80.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": 1.5,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 72,
+                "isobarDiameter": null
+            },
+            {
+                "time": "1983-12-22T12:00:00Z",
+                "lat": 9.5,
+                "lon": 79.5,
+                "wind": 25.0,
+                "pressure": null,
+                "ci": 1.5,
+                "pressureDrop": 3.0995834159888913,
+                "outermostIsobar": null,
+                "sourceRow": 73,
+                "isobarDiameter": null
+            }
+        ]
+    }
+]

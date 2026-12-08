@@ -1,0 +1,33 @@
+.storm-popup .leaflet-popup-content {
+    margin: 14px 16px;
+    line-height: 1.4;
+}
+
+.storm-popup .leaflet-popup-content p {
+    margin: 0;
+}
+
+.storm-tooltip {
+    padding: 10px 12px;
+    border-radius: 8px;
+    white-space: normal;
+}
+
+.storm-popup .leaflet-popup-content-wrapper {
+    border-radius: 10px;
+}
+
+.storm-track-tooltip {
+    min-width: 240px;
+    width: max-content;
+    max-width: 320px;
+    white-space: normal;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+@media (max-width: 47.99em) {
+    .tropicarto-sidebar {
+        box-shadow: 8px 0 24px rgba(0, 0, 0, 0.35);
+    }
+}
