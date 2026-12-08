@@ -59,6 +59,9 @@ npm run build
 - Additional basins and data sources
 - Storm selection and comparison
 - Track animation
+- Advanced filtering and search
+- Historical cyclone statistics
+- Season summaries
 
 ## Motivation
 
@@ -73,9 +76,6 @@ Tropicarto was born out of this belief — an independent, open-source effort to
 While IMD's best-track data serves as the starting point, Tropicarto ultimately aims to bring together tropical cyclone datasets from meteorological agencies around the world.
 
 No accounts. No subscriptions. No paywalls. Just data, maps and science.
-- Advanced filtering and search
-- Historical cyclone statistics
-- Season summaries
 
 ## Contributions
 
