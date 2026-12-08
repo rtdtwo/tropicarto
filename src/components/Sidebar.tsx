@@ -47,7 +47,7 @@ const Sidebar = (props: SidebarProps) => {
         <Divider />
 
         <Text size="xs" c="dimmed" ta="center" lh={1.5} style={{ flexShrink: 0 }}>
-            Independent and open source. Data courtesy of respective agencies. Not for operational forecasting. { } 
+            Independent and open source. Data courtesy of respective agencies. Not for operational forecasting. { }
             <Anchor href="https://github.com/rtdtwo/tropicarto" target="_blank" rel="noopener noreferrer" size="xs" ta="center" underline="hover">
                 View source code on GitHub
             </Anchor>.
