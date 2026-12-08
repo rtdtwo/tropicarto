@@ -63,9 +63,19 @@ npm run build
 - Historical cyclone statistics
 - Season summaries
 
-## Disclaimer
+## Contributions
 
-Tropicarto is intended for educational, research, and historical analysis purposes. It is not an official forecasting or emergency warning service. Always refer to the relevant meteorological authorities for official tropical cyclone information.
+Tropicarto is currently an independently developed and maintained project. While pull requests are not being accepted at this time, community feedback is always welcome.
+
+If you encounter a bug, notice a data discrepancy, have a feature request, or have suggestions for improving the platform, please open a GitHub issue. I will review and address them as time permits.
+
+## License
+
+Tropicarto is released under the [MIT License](https://opensource.org/license/mit), a permissive open-source license that allows anyone to use, modify, reproduce, and distribute the software, including for commercial purposes, provided the original copyright and license notice are retained.
+
+In keeping with the philosophy behind this project, I believe that software built to make scientific data more accessible should itself be freely accessible.
+
+Third-party meteorological datasets and map imagery remain subject to their respective providers' licensing and usage terms.
 
 ## Motivation
 
@@ -78,3 +88,7 @@ I believe that scientific data collected by publicly funded institutions should 
 Tropicarto was born out of this frustration, with the intention of making tropical cyclone data freely accessible through a modern, intuitive, and interactive platform.
 
 No paywalls. No accounts. No unnecessary barriers. Just data, maps, and science - as it should be.
+
+## Disclaimer
+
+Tropicarto is intended for educational, research, and historical analysis purposes. It is not an official forecasting or emergency warning service. Always refer to the relevant meteorological authorities for official tropical cyclone information.
